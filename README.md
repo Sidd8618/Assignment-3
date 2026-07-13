@@ -1,4 +1,4 @@
-# Machine Learning Projects
+# Machine Learning
 
 A collection of Machine Learning projects demonstrating supervised and unsupervised learning techniques using real-world datasets. This repository covers regression, classification, and clustering with data preprocessing, model training, evaluation, and performance comparison.
 
