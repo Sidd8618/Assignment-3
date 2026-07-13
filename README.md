@@ -1,57 +1,102 @@
-# MAGIC Gamma Telescope Classification
+# Machine Learning Projects
 
-A Machine Learning project that classifies high-energy gamma particles and hadron events using the MAGIC Gamma Telescope dataset. This project compares the performance of multiple machine learning algorithms and a Neural Network for binary classification.
+A collection of Machine Learning projects demonstrating supervised and unsupervised learning techniques using real-world datasets. This repository covers regression, classification, and clustering with data preprocessing, model training, evaluation, and performance comparison.
+
+---
+
+# Bike Rental Demand Regression
+
+A Machine Learning project that predicts bike rental demand using historical weather and seasonal data. Multiple regression algorithms are compared to identify the best-performing model.
 
 ## Project Overview
 
-The MAGIC (Major Atmospheric Gamma Imaging Cherenkov) Telescope detects high-energy gamma rays produced by cosmic sources. The objective of this project is to classify telescope observations into:
+Predict bike rental demand based on environmental and temporal features to support demand forecasting and resource planning.
 
-- **Gamma (g)** – Signal
-- **Hadron (h)** – Background Noise
+### Dataset
 
-Several machine learning models are trained and evaluated to determine the most effective classifier.
+**Bike Sharing Dataset**
 
-## Dataset
+Source:
+https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset
 
-**Dataset:** MAGIC Gamma Telescope Dataset
+### Project Workflow
+
+1. Load Dataset
+2. Data Cleaning
+3. Exploratory Data Analysis (EDA)
+4. Feature Engineering
+5. Data Preprocessing
+6. Train/Test Split
+7. Model Training
+8. Model Evaluation
+9. Performance Comparison
+
+### Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+### Regression Models
+
+- Linear Regression
+- Decision Tree Regressor
+- Random Forest Regressor
+- Gradient Boosting Regressor
+
+### Evaluation Metrics
+
+- R² Score
+- MAE
+- MSE
+- RMSE
+
+### Learning Outcomes
+
+- Regression Analysis
+- Feature Engineering
+- Model Evaluation
+- Demand Forecasting
+
+---
+
+#  MAGIC Gamma Telescope Classification
+
+A Machine Learning project that classifies high-energy gamma particles and hadron events using the MAGIC Gamma Telescope dataset. The notebook compares multiple machine learning algorithms and a Neural Network for binary classification.
+
+## Project Overview
+
+The objective is to classify telescope observations into:
+
+- **Gamma (Signal)**
+- **Hadron (Background Noise)**
+
+### Dataset
+
+**MAGIC Gamma Telescope Dataset**
 
 Source:
 https://archive.ics.uci.edu/dataset/159/magic+gamma+telescope
 
-The dataset contains **19,020 instances** with **10 numerical features** describing image parameters extracted from Cherenkov telescope observations.
+The dataset contains **19,020 observations** with **10 numerical features**.
 
-### Features
-
-- fLength
-- fWidth
-- fSize
-- fConc
-- fConc1
-- fAsym
-- fM3Long
-- fM3Trans
-- fAlpha
-- fDist
-
-Target:
-
-- Gamma (g) → 1
-- Hadron (h) → 0
-
-## Project Workflow
+### Project Workflow
 
 1. Load Dataset
 2. Data Preprocessing
 3. Label Encoding
-4. Exploratory Data Analysis (EDA)
-5. Data Standardization
-6. Random Oversampling for class balancing
+4. Exploratory Data Analysis
+5. Feature Scaling
+6. Random Oversampling
 7. Train/Validation/Test Split
 8. Model Training
 9. Model Evaluation
 10. Performance Comparison
 
-## Technologies Used
+### Technologies Used
 
 - Python
 - Pandas
@@ -61,30 +106,15 @@ Target:
 - TensorFlow / Keras
 - imbalanced-learn
 
-## Machine Learning Models
-
-The notebook implements and compares:
+### Classification Models
 
 - K-Nearest Neighbors (KNN)
 - Gaussian Naive Bayes
 - Logistic Regression
 - Support Vector Machine (SVM)
-- Artificial Neural Network (TensorFlow/Keras)
+- Artificial Neural Network
 
-## Data Preprocessing
-
-- Binary label encoding
-- Feature scaling using StandardScaler
-- Random Oversampling to balance classes
-- Dataset split:
-  - 60% Training
-  - 20% Validation
-  - 20% Testing
-
-
-## Evaluation Metrics
-
-Models are evaluated using:
+### Evaluation Metrics
 
 - Accuracy
 - Precision
@@ -92,37 +122,107 @@ Models are evaluated using:
 - F1-Score
 - Classification Report
 
-## Neural Network Architecture
+### Learning Outcomes
 
-- Input Layer (10 Features)
-- Dense Hidden Layer (ReLU)
-- Dropout Layer
-- Output Layer (Sigmoid)
+- Binary Classification
+- Data Preprocessing
+- Feature Scaling
+- Handling Class Imbalance
+- Neural Networks
+- Model Comparison
 
-Loss Function:
-- Binary Crossentropy
+---
 
-Optimizer:
-- Adam
+#  Seeds Unsupervised Learning
 
-Evaluation:
-- Accuracy
-- Validation Loss
-  
-## Learning Outcomes
+An Unsupervised Machine Learning project that groups wheat seed varieties into clusters using clustering algorithms without target labels.
 
-- Data preprocessing
-- Feature scaling
-- Handling class imbalance
-- Model comparison
-- Neural Network implementation
-- Binary classification
-- Performance evaluation
+## Project Overview
 
-## Future Improvements
+The objective is to discover natural groupings in the Seeds dataset and visualize cluster formation using unsupervised learning techniques.
 
-- Hyperparameter tuning using GridSearchCV
-- Cross-validation
-- ROC-AUC analysis
-- XGBoost and Random Forest implementation
-- Model deployment using Flask or Streamlit
+### Dataset
+
+**Seeds Dataset**
+
+Source:
+https://archive.ics.uci.edu/dataset/236/seeds
+
+The dataset contains measurements of wheat kernels belonging to three different varieties.
+
+### Project Workflow
+
+1. Load Dataset
+2. Data Cleaning
+3. Exploratory Data Analysis
+4. Feature Scaling
+5. Clustering
+6. Cluster Visualization
+7. Cluster Evaluation
+
+### Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+### Clustering Algorithms
+
+- K-Means Clustering
+- Hierarchical Clustering
+
+### Evaluation Metrics
+
+- Silhouette Score
+- Cluster Visualization
+- Cluster Analysis
+
+### Learning Outcomes
+
+- Unsupervised Learning
+- Clustering Techniques
+- Feature Scaling
+- Cluster Evaluation
+- Data Visualization
+
+# Technologies
+
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- TensorFlow / Keras
+
+---
+
+# Skills Demonstrated
+
+- Data Preprocessing
+- Exploratory Data Analysis (EDA)
+- Regression
+- Classification
+- Clustering
+- Feature Engineering
+- Feature Scaling
+- Model Evaluation
+- Machine Learning
+- Neural Networks
+- Unsupervised Learning
+
+---
+
+# Future Improvements
+
+- Hyperparameter Tuning
+- Cross Validation
+- XGBoost & LightGBM
+- Random Forest Optimization
+- PCA for Dimensionality Reduction
+- Interactive Visualizations
+- Model Deployment using Flask or Streamlit
